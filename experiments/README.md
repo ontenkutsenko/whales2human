@@ -93,6 +93,19 @@ python3 -I experiments/fourth.py
 
 The four Caribbean groups give **51/107 versus 34/1,293**, with **48/99 versus 12 expected** after matching. The summary replay does not regenerate the original pairings or the reassignment of clicks hidden by overlap. Use [the selection rules](../discoveries/fourth-click.md) and [sources](../SOURCES.md) to challenge those steps.
 
+## Vowel switch
+
+[NEW · Vowel after another coda](../theories/current/vowel-switch.md) needs two text files. Neither is redistributed here.
+
+```sh
+mkdir -p "$D/V" "$D/S14"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/coda-vowel-phonology/be751b8761c87813754dba10ad7068a9e71367c0/codamd.csv -o "$D/V/codamd.csv"
+curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/01abf1bbd6724ede58e8ae8c6710c88385349aa2/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S14/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/vowel_switch.py --vowels "$D/V/codamd.csv" --timing "$D/S14/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+Expect 813 development pairs, 28/473 switches after another coda and 20/340 without, an MH difference of +0.0099, a date sign-flip p of 0.4375, and 0 holdout pairs. The script checks both SHA-256 values and uses no fitted model.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).

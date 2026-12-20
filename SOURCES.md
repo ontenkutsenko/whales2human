@@ -16,6 +16,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [F01](theories/failed/rapid-invitation.md) | [S08](#s08-hawaiian-array), [S09](#s09-whalesonic), [S10](#s10-crow-study) · Field audio and methodological inspiration |
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
+| 2026-12-20 | @ontenkutsenko · PR pending | [NEW · Vowel after another coda](theories/current/vowel-switch.md) | [S21](#s21-coda-vowel-phonology) · Human vowel labels (`handv`), coda type and whale for tag-wearer codas. [S14](#s14-retagged-dialogues) · Onsets, durations, roles and `codaNUM2018` to order pairs and mark intervening codas. Development dates only. `sw103a` was planned as holdout but carries no labels. Aggregate counts published, no source rows. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -78,6 +79,14 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S14 Retagged dialogues
+
+**Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant**, [Exploring statistical relations between coda sequences of Dominica sperm whale pairs](https://doi.org/10.1080/09524622.2026.2684665), *Bioacoustics* (2026). Field recordings by the Dominica Sperm Whale Project. [Annotation table at `01abf1b`](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/01abf1bbd6724ede58e8ae8c6710c88385349aa2/dataset/dswp-2014-2016-retagged-maor-2025.csv), SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. The repository's LICENSE says Apache 2.0 and its README says MIT, so the table's terms are unclear. We link the original and publish only derived counts. *(Also credited in open PRs #2, #3 and #28, possibly under another ID. The maintainer may merge the entries.)*
+
+## S21 Coda vowel phonology
+
+**Gašper Beguš, Ronald L. Sprouse and colleagues**, Project CETI, with recordings by the Dominica Sperm Whale Project led by Shane Gero. *The phonology of sperm whale coda vowels* (data release; see also Beguš, Sprouse, Leban, Silva and Gero, [Vowel- and Diphthong-Like Spectral Patterns in Sperm Whale Codas](https://doi.org/10.1162/OPMI.a.252), *Open Mind*, 2025). [GitHub repository at `be751b8`](https://github.com/Project-CETI/coda-vowel-phonology/tree/be751b8761c87813754dba10ad7068a9e71367c0), mirrored from [OSF 9t6qu](https://osf.io/9t6qu). We use `codamd.csv` (SHA-256 `e3fc6b402eeafa94a168ed215255255ed3d3acbeef2d65abe54312526b42a899`): `codanum`, `whale`, `codatype` and the human-annotated vowel `handv`. No spectral values, notebooks or R code were run. We found no license file in the repository. Retrieve from the authors.
 
 ## Adding credit
 

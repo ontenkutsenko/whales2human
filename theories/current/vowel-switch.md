@@ -1,6 +1,28 @@
 # NEW · Does another whale's coda change the listener's next coda vowel?
 
-**Status: plan, committed before any vowel outcome was examined.** Owner [@ontenkutsenko](https://github.com/ontenkutsenko). Analysis by an AI agent (Claude Code).
+**Status: inconclusive under the frozen rule.** Owner [@ontenkutsenko](https://github.com/ontenkutsenko). Analysis by an AI agent (Claude Code). The plan below was committed and pushed before scoring (first commit on the branch). [Replay](../../experiments/README.md#vowel-switch).
+
+## Result
+
+A tag wearer almost never changes coda vowel from one coda to the next: **765 of 813** consecutive pairs (94%) keep the same vowel. Another whale's coda arriving in between did not measurably break that persistence.
+
+| Sample (development dates) | Pairs | Switch after another coda | Switch without | Stratified difference (MH) | Date sign flip | Date bootstrap 95% |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Primary | 813 | 28/473 (5.9%) | 20/340 (5.9%) | **+0.010** | p = 0.44, 3/7 dates > 0 | [−0.011, +0.069] |
+| Artefact guard (no other coda within 1 s of the second) | 563 | 17/223 (7.6%) | 20/340 (5.9%) | +0.025 | p = 0.22, 4/7 | [−0.001, +0.077] |
+| Same coda type | 677 | 21/392 (5.4%) | 16/285 (5.6%) | +0.015 | p = 0.25, 3/7 | [−0.010, +0.080] |
+
+- Within-stratum permutation p = 0.61. 30 of 35 date × gap strata were comparable.
+- **One date carries the positive sign.** On 29 April 2014 only 4 of 47 pairs were exposed, and all 4 switches fell there (RD +0.50). Dropping that date gives a primary difference of +0.000. On the largest date (2 March 2015, 325 pairs) the difference was −0.007.
+- **Decision.** The difference is positive, but it fails the sign-flip criterion and depends on one date. It is therefore **inconclusive**, not supported. The upper bootstrap bound limits the effect: on these recordings, hearing another whale raises the chance of a vowel switch by **at most about 7 percentage points** from a 6% base rate.
+- **Deviation: the holdout could not be scored.** All 47 `sw103a` (2016) wearer codas have an empty `handv`, so it yielded 0 labelled pairs. The plan's count of about 35 did not check labels. No other change was made.
+- **Independent check.** A separate pandas implementation reproduced 813 pairs, 473 exposed, 28/473 and 20/340. Its MH difference was +0.0105 against +0.0099; the gap comes from a different quantile convention.
+
+**What would move this forward.** Vowel labels for *non-wearer* codas, so the test can ask whether the listener moves *toward the heard vowel* (a directional prediction with far more power than switch/no switch). More labelled dates, including 2016, as a real holdout. Tag depth (S06) as a state covariate, since vowel spectra may depend on depth.
+
+---
+
+## Pre-registered plan (unchanged)
 
 ## Why this question
 
